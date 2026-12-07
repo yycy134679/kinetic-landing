@@ -17,6 +17,12 @@
 任选一种：
 
 - 把仓库地址 `https://github.com/yycy134679/kinetic-landing` 发给你的 Agent，让它安装这个 Skill。
+- 用 [skills](https://github.com/vercel-labs/skills) 命令行安装（需要 Node.js，只用于安装）：
+
+```bash
+npx skills add yycy134679/kinetic-landing
+```
+
 - 手动：克隆仓库，把整个目录复制或符号链接到所用 Agent 宿主读取技能的目录。
 
 安装后新开一个会话即可使用。
