@@ -1,0 +1,47 @@
+{
+  "skill_name": "kinetic-landing",
+  "evals": [
+    {
+      "id": 1,
+      "name": "ai-bookkeeping-app",
+      "prompt": "帮我给一款 AI 记账 App「小账本」做一个产品落地页，想要有设计感、有动效，别像模板。卖点：拍一张小票就自动记好账；每月告诉你钱花哪了；全家可以一起记一本账。目标用户是 25-35 岁刚成家的年轻人。输出一个能直接用浏览器打开的 HTML 文件。",
+      "expected_output": "单文件 index.html：首屏有表现“拍票→自动入账”的动态可视化，三个卖点各成一屏论证，动效有节制且可关闭。",
+      "files": [],
+      "expectations": [
+        "产出单个 HTML 文件，除字体外不依赖外部 JS/CSS 库",
+        "包含 prefers-reduced-motion 处理",
+        "用 IntersectionObserver 让区块动画只在可见时运行",
+        "首屏包含由 canvas、SVG 或 DOM 动画实现的动态可视化，而非静态图片",
+        "375px 宽度下页面没有横向滚动"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "dev-cli-dark",
+      "prompt": "我们做了一个开源命令行工具 shipit：一条命令把本地项目部署到任意云，部署速度比手动快 10 倍，支持回滚。帮我做个落地页，面向开发者，暗色风格，要那种一看就很懂行、动效很细腻的感觉。单个 HTML 文件就行。",
+      "expected_output": "暗色单文件落地页：首屏把“一条命令→多云部署、快 10 倍”演出来，数字类卖点有醒目的数字排版，交互元素有按压反馈。",
+      "files": [],
+      "expectations": [
+        "产出单个 HTML 文件，除字体外不依赖外部 JS/CSS 库",
+        "默认呈现暗色主题",
+        "包含 prefers-reduced-motion 处理",
+        "首屏包含由 canvas、SVG 或 DOM 动画实现的动态可视化，而非静态图片",
+        "375px 宽度下页面没有横向滚动"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "offline-coffee-shop",
+      "prompt": "给我们街角的精品咖啡店「慢半拍」做个宣传落地页吧，我们主打现场手冲、每周换豆子、可以带电脑来坐一下午。想要页面有点意思，能让人记住。",
+      "expected_output": "非科技类产品也能有一个贴合自身的首屏隐喻（如萃取过程），视觉不照搬科技产品的像素或 Agent 元素，语气与咖啡店相符。",
+      "files": [],
+      "expectations": [
+        "产出单个 HTML 文件，除字体外不依赖外部 JS/CSS 库",
+        "包含 prefers-reduced-motion 处理",
+        "首屏包含由 canvas、SVG 或 DOM 动画实现的动态可视化，而非静态图片",
+        "页面不出现 Mira、Agent、100x throughput 等与咖啡店无关的参考站元素",
+        "375px 宽度下页面没有横向滚动"
+      ]
+    }
+  ]
+}

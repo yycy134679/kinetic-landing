@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="{{light 或 dark，按基调定}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{产品名}} — {{一句话主张}}</title>
+<meta name="description" content="{{一句话主张的展开}}">
+<!-- kl:css -->
+<style>
+  /* 页面专属样式：品牌色覆盖、首屏机器、舞台演示、标题语义循环动效 */
+  :root { --kl-accent: {{品牌强调色}}; /* 温暖、人文基调：--kl-display: var(--kl-serif); 并给 <html> 加 class="kl-serif-display" */ }
+  :root[data-theme="dark"] { --kl-accent: {{暗色下提亮的强调色}}; }
+
+  .nav { position: sticky; top: 0; z-index: 10; backdrop-filter: blur(10px); background: color-mix(in srgb, var(--kl-bg) 86%, transparent); border-bottom: 1px solid var(--kl-line); }
+  .nav .kl-wrap { display: flex; align-items: center; justify-content: space-between; height: 56px; }
+
+  .hero { position: relative; min-height: 100svh; padding-top: clamp(28px, 6vh, 64px); overflow: hidden; }
+  .hero-copy { position: relative; z-index: 2; text-align: center; }
+  .hero-cta { display: flex; justify-content: center; gap: 10px; margin-top: clamp(18px, 3vh, 30px); }
+  .machine { position: relative; height: clamp(320px, 52vh, 560px); margin-top: clamp(16px, 3vh, 32px); }
+
+  .cta-card { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 24px 28px; }
+  @media (max-width: 720px) { .cta-card { flex-direction: column; align-items: flex-start; } }
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="kl-wrap">
+    <a href="#" class="logo">{{产品名}}</a>
+    <a class="kl-btn" href="#get">{{主行动}}</a>
+  </div>
+</header>
+
+<main>
+  <!-- 首屏：主张 + 价值机器（规则见 references/hero-machine.md） -->
+  <section class="hero kl-dots" id="hero" data-kl-live>
+    <div class="kl-wrap hero-copy">
+      <h1 class="kl-display">
+        <span class="kl-rise" style="display:block">{{主张第一行}}</span>
+        <span class="kl-rise" style="display:block; --d:.14s">{{主张第二行}}</span>
+        <!-- 可选装置，只在符合基调与主张时使用（见 design-dna.md 第 4 条）：
+             词槽 <span class="kl-cycle" data-words="词1|词2|词3" data-colors="#色1|#色2|#色3"></span>
+             数字徽记 <span class="kl-x"><i></i><i></i><i></i>10x</span>（三个 <i> 是速度线，主张不是“快”时删掉） -->
+      </h1>
+      <p class="kl-lead kl-rise" style="--d:.22s">{{一句话说明给谁、解决什么}}</p>
+      <div class="hero-cta kl-rise" style="--d:.3s">
+        <a class="kl-btn" href="#get">{{主行动}}</a>
+        <a class="kl-btn kl-btn--ghost" href="#a1">{{次行动}}</a>
+      </div>
+    </div>
+    <div class="machine" aria-hidden="true">
+      <!-- 价值机器：输入 → 加工 → 产出 + 计量器 -->
+    </div>
+    <button class="kl-replay" data-kl-replay="#hero" aria-label="重播动画">↻</button>
+  </section>
+
+  <!-- 论据区：每条论据一屏。复制这一段，最多 3–4 段 -->
+  <section class="kl-section" id="a1" data-kl-live>
+    <div class="kl-wrap">
+      <h2 class="kl-h2 kl-split">{{论据标题前半}}<span class="kl-blk">{{结论词}}</span></h2>
+      <div class="kl-tabset" data-auto="8000">
+        <div class="kl-tabs">
+          <span class="kl-glider" aria-hidden="true"></span>
+          <button class="kl-tab is-on">{{子论点 1}}</button>
+          <button class="kl-tab">{{子论点 2}}</button>
+          <button class="kl-tab">{{子论点 3}}</button>
+        </div>
+        <p class="kl-caption" aria-live="polite"></p>
+        <div class="kl-stage">
+          <button class="kl-arrow is-prev" aria-label="上一个">‹</button>
+          <div class="kl-frame">
+            <div class="kl-panel" data-caption="{{子论点 1 的一句说明}}"><!-- 可运行的产品模拟 --></div>
+            <div class="kl-panel" data-caption="{{子论点 2 的一句说明}}"></div>
+            <div class="kl-panel" data-caption="{{子论点 3 的一句说明}}"></div>
+          </div>
+          <button class="kl-arrow is-next" aria-label="下一个">›</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="kl-section" id="get">
+    <div class="kl-wrap">
+      <div class="kl-brut cta-card kl-reveal">
+        <div>
+          <h2 style="margin:0">{{收尾行动标题}}</h2>
+          <p style="margin:.3em 0 0; color:var(--kl-ink-2)">{{降低门槛的一句话}}</p>
+        </div>
+        <a class="kl-btn" href="#">{{主行动}} →</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="kl-wrap" style="padding:40px var(--kl-pad); color:var(--kl-ink-3); font-size:13px">
+  © {{年份}} {{产品名}}
+  <button class="kl-btn kl-btn--ghost" data-kl-theme-toggle style="min-height:32px; padding:4px 12px; font-size:13px">切换深浅</button>
+</footer>
+
+<!-- kl:js -->
+<script>
+  KL.ready(() => {
+    /* 首屏机器、舞台模拟、标题循环动效写在这里。循环一律挂在 KL.loop / KL.every / .kl-loop 上，
+       让它们只在所在区块可见时运行。 */
+  });
+</script>
+</body>
+</html>
