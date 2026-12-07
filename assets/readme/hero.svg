@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+  <title id="title">kinetic-landing：把落地页做成一场会动的论证</title>
+  <desc id="desc">Agent Skill。左侧是标题“落地页不是模板，是一场会动的论证”，右侧是首屏价值机器示意：卖点输入，经过论证骨架加工，产出单文件 index.html，底部计量器表示三条论据逐条成立。</desc>
+
+  <defs>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#1B1B1C" fill-opacity=".13"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1200" height="420" rx="24"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="420" fill="#F7F5F0"/>
+    <rect width="1200" height="420" fill="url(#dots)"/>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="419" rx="23.5" fill="none" stroke="#1B1B1C" stroke-opacity=".12"/>
+
+  <!-- 标题区 -->
+  <g id="title-block" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Segoe UI', sans-serif" fill="#1B1B1C">
+    <text x="64" y="76" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" letter-spacing="1.5" fill="#55534E">AGENT SKILL · 单文件 HTML 落地页</text>
+    <text x="62" y="140" font-size="58" font-weight="700" letter-spacing="-2.2">kinetic-landing</text>
+
+    <text x="64" y="218" font-size="44" font-weight="600">落地页不是模板，</text>
+    <text x="64" y="284" font-size="44" font-weight="600">是一场</text>
+    <!-- 高亮块：墨色硬投影 + 强调色块 -->
+    <rect x="207" y="238" width="232" height="62" fill="#1B1B1C"/>
+    <rect x="202" y="233" width="232" height="62" fill="#2A58C0"/>
+    <text x="218" y="283" font-size="44" font-weight="600" fill="#F7F5F0">会动的论证</text>
+    <!-- 贴纸标签 -->
+    <g transform="translate(448 258) rotate(-7)">
+      <rect width="136" height="32" rx="4" fill="#1B1B1C"/>
+      <text x="68" y="22" font-size="18" font-weight="600" fill="#F7F5F0" text-anchor="middle">一主张 三论据</text>
+    </g>
+
+    <text x="64" y="352" font-size="20" fill="#55534E">先定基调 · 首屏价值机器 · 语义动效 · 离线可开</text>
+  </g>
+
+  <!-- 价值机器示意：输入 → 加工 → 产出 + 计量器 -->
+  <g id="value-machine" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Segoe UI', sans-serif">
+    <text x="690" y="76" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" letter-spacing="1" fill="#8A877F">输入</text>
+    <text x="852" y="76" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" letter-spacing="1" fill="#8A877F">加工</text>
+    <text x="1016" y="76" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" letter-spacing="1" fill="#8A877F">产出</text>
+
+    <!-- 输入：卖点 -->
+    <g fill="#1B1B1C" font-size="20">
+      <rect x="690" y="104" width="112" height="44" rx="22" fill="#FFFFFF" fill-opacity=".7" stroke="#1B1B1C" stroke-opacity=".35"/>
+      <text x="746" y="133" text-anchor="middle">卖点 1</text>
+      <rect x="690" y="160" width="112" height="44" rx="22" fill="#FFFFFF" fill-opacity=".7" stroke="#1B1B1C" stroke-opacity=".35"/>
+      <text x="746" y="189" text-anchor="middle">卖点 2</text>
+      <rect x="690" y="216" width="112" height="44" rx="22" fill="#FFFFFF" fill-opacity=".7" stroke="#1B1B1C" stroke-opacity=".35"/>
+      <text x="746" y="245" text-anchor="middle">卖点 3</text>
+    </g>
+
+    <!-- 汇入的流线 -->
+    <g fill="none" stroke="#2A58C0" stroke-width="2.5" stroke-dasharray="2 7" stroke-linecap="round">
+      <path d="M806 126 C 830 126, 832 182, 850 182"/>
+      <path d="M806 182 L 850 182"/>
+      <path d="M806 238 C 830 238, 832 182, 850 182"/>
+    </g>
+
+    <!-- 加工：论证骨架（硬投影 = 可交互语义） -->
+    <rect x="858" y="122" width="128" height="128" rx="14" fill="#2A58C0"/>
+    <rect x="852" y="116" width="128" height="128" rx="14" fill="#FFFFFF" stroke="#1B1B1C" stroke-width="2"/>
+    <text x="916" y="164" font-size="22" font-weight="700" fill="#1B1B1C" text-anchor="middle">论证</text>
+    <text x="916" y="194" font-size="18" fill="#55534E" text-anchor="middle">基调</text>
+    <text x="916" y="220" font-size="18" fill="#55534E" text-anchor="middle">主张 → 论据</text>
+
+    <path d="M986 182 L 1008 182" stroke="#2A58C0" stroke-width="2.5" stroke-dasharray="2 7" stroke-linecap="round"/>
+    <path d="M1004 175 L 1012 182 L 1004 189" fill="none" stroke="#2A58C0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- 产出：单文件页面 -->
+    <rect x="1016" y="104" width="124" height="156" rx="10" fill="#FFFFFF" stroke="#1B1B1C" stroke-width="2"/>
+    <rect x="1016" y="104" width="124" height="26" rx="10" fill="#1B1B1C"/>
+    <rect x="1016" y="118" width="124" height="12" fill="#1B1B1C"/>
+    <circle cx="1031" cy="117" r="3.5" fill="#F7F5F0" fill-opacity=".7"/>
+    <circle cx="1043" cy="117" r="3.5" fill="#F7F5F0" fill-opacity=".7"/>
+    <rect x="1030" y="146" width="96" height="10" rx="2" fill="#1B1B1C"/>
+    <rect x="1030" y="162" width="58" height="10" rx="2" fill="#1B1B1C"/>
+    <rect x="1092" y="160" width="36" height="14" fill="#2A58C0"/>
+    <rect x="1030" y="186" width="96" height="40" rx="4" fill="none" stroke="#1B1B1C" stroke-opacity=".3"/>
+    <path d="M1040 216 L 1060 204 L 1076 210 L 1096 196 L 1116 200" fill="none" stroke="#2A58C0" stroke-width="2"/>
+    <text x="1078" y="250" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" fill="#55534E" text-anchor="middle">index.html</text>
+
+    <!-- 计量器 -->
+    <g>
+      <rect x="690" y="300" width="42" height="10" rx="2" fill="#2A58C0"/>
+      <rect x="736" y="300" width="42" height="10" rx="2" fill="#2A58C0"/>
+      <rect x="782" y="300" width="42" height="10" rx="2" fill="#2A58C0"/>
+      <rect x="828" y="300" width="42" height="10" rx="2" fill="#2A58C0"/>
+      <rect x="874" y="300" width="42" height="10" rx="2" fill="#2A58C0"/>
+      <rect x="920" y="300" width="42" height="10" rx="2" fill="#2A58C0"/>
+      <rect x="966" y="300" width="42" height="10" rx="2" fill="#2A58C0" fill-opacity=".55"/>
+      <rect x="1012" y="300" width="42" height="10" rx="2" fill="#1B1B1C" fill-opacity=".12"/>
+      <rect x="1058" y="300" width="42" height="10" rx="2" fill="#1B1B1C" fill-opacity=".12"/>
+      <rect x="1104" y="300" width="36" height="10" rx="2" fill="#1B1B1C" fill-opacity=".12"/>
+      <text x="690" y="346" font-size="18" fill="#55534E">计量器：论据逐条成立</text>
+      <text x="1140" y="346" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="20" font-weight="700" fill="#1B1B1C" text-anchor="end">2 / 3</text>
+    </g>
+  </g>
+</svg>
